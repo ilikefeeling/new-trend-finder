@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://new-trend-finder.vercel.app/sitemap.xml

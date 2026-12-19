@@ -5,8 +5,32 @@ import "./globals.css";
 import { AuthProvider } from "@/contexts/AuthContext";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://new-trend-finder.vercel.app"),
   title: "Next Shorts - YouTube Shorts Trend Analyzer",
   description: "AI-driven YouTube Shorts analysis. 트렌드 분석, 성공 공식 역설계, 그리고 바이럴 아이디어 생성을 단 몇 초 만에 완료하세요.",
+  alternates: {
+    canonical: "https://new-trend-finder.vercel.app/",
+  },
+  openGraph: {
+    type: "website",
+    title: "Next Shorts - YouTube Shorts Trend Analyzer",
+    description: "AI-driven YouTube Shorts analysis. 트렌드 분석, 성공 공식 역설계, 그리고 바이럴 아이디어 생성을 단 몇 초 만에 완료하세요.",
+    url: "https://new-trend-finder.vercel.app/",
+    images: [
+      {
+        url: "https://new-trend-finder.vercel.app/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Next Shorts - YouTube Shorts Trend Analyzer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Next Shorts - YouTube Shorts Trend Analyzer",
+    description: "AI-driven YouTube Shorts analysis. 트렌드 분석, 성공 공식 역설계, 그리고 바이럴 아이디어 생성을 단 몇 초 만에 완료하세요.",
+    images: ["https://new-trend-finder.vercel.app/og-image.png"],
+  },
 };
 
 export default function RootLayout({
@@ -16,6 +40,24 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "SoftwareApplication",
+              name: "Next Shorts - YouTube Shorts Trend Analyzer",
+              url: "https://new-trend-finder.vercel.app/",
+              description:
+                "AI-driven YouTube Shorts analysis. 트렌드 분석, 성공 공식 역설계, 그리고 바이럴 아이디어 생성을 단 몇 초 만에 완료하세요.",
+              applicationCategory: "Media",
+              operatingSystem: "Web",
+              image: "https://new-trend-finder.vercel.app/og-image.png",
+            }),
+          }}
+        />
+      </head>
       <body className="antialiased min-h-screen bg-background text-foreground selection:bg-primary/30 relative">
         {/* Global Gradient Mesh Background */}
         <div className="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
